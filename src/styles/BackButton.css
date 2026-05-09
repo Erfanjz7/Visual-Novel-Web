@@ -1,0 +1,91 @@
+.back-button {
+  font-size: 17px;
+  font-weight: 600;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  letter-spacing: 0.5px;
+  position: fixed;
+  top: 4vh;
+  left: 2vw;
+  z-index: 1000;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #ff6b9d 0%, #c06c84 100%);
+  border: none;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.back-button:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.back-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 107, 157, 0.4);
+}
+
+.back-button:active {
+  transform: translateY(0);
+}
+
+.back-arrow {
+  /* font-size: 20px;
+  font-weight: bold; */
+  transition: transform 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.back-button:hover .back-arrow {
+  transform: translateX(-4px);
+}
+
+.back-text {
+  position: relative;
+  z-index: 1;
+}
+
+/* Alternative compact style */
+.back-button.compact {
+  padding: 10px 16px;
+  /* font-size: 14px; */
+}
+
+/* Alternative circular style */
+.back-button.circular {
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  border-radius: 50%;
+  justify-content: center;
+}
+
+.back-button.circular .back-text {
+  display: none;
+}
+
+.back-button-container.custom-position {
+  top: 30px;
+  left: 30px;
+}
+
+.back-button-container.bottom-left {
+  top: auto;
+  bottom: 20px;
+  left: 20px;
+}
